@@ -104,3 +104,11 @@ Expressions allow for more complex operations on variables. They can be used in 
 	<<set $gold to 1>>
 <<endif>>
 ```
+
+### Using variables in dialogue
+Jarn includes support for inserting the values of variables into dialogue.
+
+```
+<<set $gold to 1>>
+B: I currently have {{ $gold }} gold.
+```
